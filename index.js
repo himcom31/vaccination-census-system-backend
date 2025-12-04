@@ -28,7 +28,7 @@ const isvaccinated = require('./Routes/number-vaccinated');
 const numberNotVaccinated = require('./Routes/number-not-vaccinated');
 const numberGenderMale = require('./Routes/number-gender-male');
 const numberGenderFemale = require('./Routes/number-gender-female');
-const postRecordsRoute = require('./routes/PostRecords');
+const postRecordsRoute = require('./Routes/PostRecords');
 const numberGenderOthers = require('./Routes/number-gender-others');
 app.use(recordsRoutes);
 app.use(isvaccinatedRoutes);
