@@ -39,6 +39,10 @@ app.use(numberGenderFemale);
 app.use(postRecordsRoute);
 app.use(numberGenderOthers);
 
+app.get("/", (req, res) => {
+  res.send("Vaccination Census Backend is running 🚀");
+});
+
 // ===============================
 // 🔥 START SERVER
 // ===============================
